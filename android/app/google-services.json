@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "950047502272",
+    "project_id": "donaaa-7b73f",
+    "storage_bucket": "donaaa-7b73f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:950047502272:android:63e5331da556a5cf1f6225",
+        "android_client_info": {
+          "package_name": "com.example.clean_api_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5sYVxW9X6YJX9TlEAwqYZ03FEmaesVg0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:950047502272:android:53aeffd14b9a82b91f6225",
+        "android_client_info": {
+          "package_name": "com.example.coffee_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5sYVxW9X6YJX9TlEAwqYZ03FEmaesVg0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
